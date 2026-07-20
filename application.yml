@@ -1,0 +1,10 @@
+server:
+  port: 5555
+
+jetgeo:
+  level: district
+  geo-data-parent-path: resources\geodata
+  geo-data-country-path: resources\CN.txt
+  coordinate:
+    input-system: wgs84
+    data-system: wgs84
